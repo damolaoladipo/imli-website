@@ -1,12 +1,9 @@
-
 import type { NextConfig } from "next";
 import { createMDX } from "fumadocs-mdx/next";
 
 const withMDX = createMDX();
 
-
 const nextConfig: NextConfig = {
-  
   async redirects() {
     return [
       {
@@ -29,6 +26,42 @@ const nextConfig: NextConfig = {
         hostname: "images.unsplash.com",
       },
     ],
+  },
+  turbopack: {
+    rules: {
+      "*.json": {
+        as: "*.js",
+        loaders: [
+          {
+            loader: "fumadocs-mdx/webpack/meta",
+            options: {
+              type: "turbopack",
+              configPath: "./source.config.ts",
+              outDir: ".source",
+              compiledConfigPath: ".source/source.config.mjs",
+              isDev: false,
+              macro: false,
+            },
+          },
+        ],
+      },
+      "*.yaml": {
+        as: "*.js",
+        loaders: [
+          {
+            loader: "fumadocs-mdx/webpack/meta",
+            options: {
+              type: "turbopack",
+              configPath: "./source.config.ts",
+              outDir: ".source",
+              compiledConfigPath: ".source/source.config.mjs",
+              isDev: false,
+              macro: false,
+            },
+          },
+        ],
+      },
+    },
   },
 };
 

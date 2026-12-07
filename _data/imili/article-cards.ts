@@ -88,7 +88,7 @@ export const articleCardHomepageItems: ArticleCardItem[] = [
     date: "November 12, 2026",
     title: "Fighting Information Disorder: Why IMILI Focuses on Building a More Informed Society - Director",
     summary:
-      "Dr. Sharon Idris discusses IMILI's evolution from NOUN's Department of Mass Communication to a UNESCO Category 2 Institute, its global partnerships addressing information disorder, and its programs promoting media and information literacy across Africa and worldwide.",
+      "Dr. Sharon Omotoso discusses IMILI's evolution from NOUN's Department of Mass Communication to a UNESCO Category 2 Institute, its global partnerships addressing information disorder, and its programs promoting media and information literacy across Africa and worldwide.",
     category: "News",
   },
   {
