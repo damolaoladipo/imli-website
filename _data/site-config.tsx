@@ -37,6 +37,7 @@ export const siteConfig = {
     projects: "/projects",
     afaxP: "/afax-p",
     newsletter: "/resources/newsletter",
+    publications: "/resources/publications",
     contact: "/contact",
   },
   links: {

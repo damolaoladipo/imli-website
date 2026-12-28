@@ -14,6 +14,7 @@ type NewsletterShareButtonProps = {
   url: string;
   title: string;
   text: string;
+  shareLabel?: string;
 };
 
 function OutlineCircleIcon({ children }: { children: React.ReactNode }) {
@@ -34,6 +35,7 @@ export function NewsletterShareButton({
   url,
   title,
   text,
+  shareLabel = "Share Newsletter",
 }: NewsletterShareButtonProps) {
   const [copied, setCopied] = useState(false);
 
@@ -74,7 +76,7 @@ export function NewsletterShareButton({
           </OutlineCircleIcon>
         }
       >
-        Share Newsletter
+        {shareLabel}
       </CustomButton>
       <CustomButton
         type="button"

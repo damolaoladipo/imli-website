@@ -222,7 +222,7 @@ export const headerNavItems: HeaderNavItem[] = [
         },
         {
           label: "Publications",
-          description: "Research and policy papers",
+          description: "Reports, bulletins, and papers",
           href: "/resources/publications",
           icon: BookMarked,
         },

@@ -47,3 +47,5 @@ export { ProjectsIndexSection } from "./ProjectsIndexSection";
 export { NewsletterIndexSection } from "./NewsletterIndexSection";
 export { NewsletterDetailSection } from "./NewsletterDetailSection";
 export { NewsletterShareButton } from "./NewsletterShareButton";
+export { PublicationIndexSection } from "./PublicationIndexSection";
+export { PublicationDetailSection } from "./PublicationDetailSection";
