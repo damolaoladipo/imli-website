@@ -55,7 +55,7 @@ export const publications: readonly Publication[] = [
     subtitle:
       "Monitoring Misinformation, Disinformation and Online Hate Speech Ahead of Nigeria’s 2027 General Elections",
     slug: "election-information-integrity-monitoring-issue-01",
-    series: "Road to 2027",
+    series: "Road to 2027 Elections",
     issueLabel: "Issue 01 · Inaugural Bulletin",
     type: "bulletin",
     description:
